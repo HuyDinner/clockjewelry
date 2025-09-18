@@ -1,0 +1,6 @@
+/vendor/
+*.log
+*.tmp
+*.bak
+*.sql
+*.env
